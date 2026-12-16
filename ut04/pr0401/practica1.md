@@ -11,4 +11,6 @@
 
 ## Ejercicio 3
 
-![Ejercicio 3](img/ej3.png)
+![Ejercicio 3](capturas/Ej3.png)
+![Ejercicio 3 Funciona](capturas/Ej3Funciona.png)
+
