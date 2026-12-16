@@ -2,7 +2,5 @@
 
 [Práctica 2](./pr0302/pr0302.md)
 
-[Práctica 4](./pr0204/pr0204.md)
-
 [Enlace para volver](../index.md)
 
