@@ -67,3 +67,8 @@ for datos in mensajes:
 ![Ejercicio 7](capturas/Ej7.png)
 ![Ejercicio 7 Event](capturas/Ej7Event.png)
 ![Ejercicio 7 Funciona](capturas/Ej7Funciona.png)
+
+## Ejercicio 8
+
+![Ejercicio 8](capturas/Ej8.png)
+![Ejercicio 8 Funciona](capturas/Ej8Funciona.png)
