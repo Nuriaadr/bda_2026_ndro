@@ -57,7 +57,13 @@ for datos in mensajes:
 ## Ejercicio 6
 
 ![Ejercicio 6](capturas/Ej6.png)
-![Ejercicio 6 Funciona](capturas/Ej6Funciona.png)
 
 ### Habría que editar el 13:27 a 8:40, ya que ese solo lo puse de prueba.
 ![Ejercicio 6 Event](capturas/Ej6Event.png)
+![Ejercicio 6 Funciona](capturas/Ej6Funciona.png)
+
+## Ejercicio 7
+
+![Ejercicio 7](capturas/Ej7.png)
+![Ejercicio 7 Event](capturas/Ej7Event.png)
+![Ejercicio 7 Funciona](capturas/Ej7Funciona.png)
